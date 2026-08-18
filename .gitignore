@@ -1,0 +1,44 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+
+# Dependencies and package-manager state
+node_modules/
+.pnpm-store/
+
+# Build, test, and cache output
+lib/
+dist/
+coverage/
+.cache/
+*.tsbuildinfo
+pnpm-debug.log*
+
+# DSH runtime data and worktrees
+.storages/
+.sessions/
+.artifacts/
+.worktrees/
+worktrees/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+tmp/
+*.log
+*.orig
+*.swp
+
+# Embedded fork checkout (independent git repo, see README)
+deepseek-harness/
