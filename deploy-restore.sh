@@ -3,7 +3,7 @@
 set -e
 D="/Applications/DSH Desktop.app/Contents/Resources/app.asar.unpacked/node_modules/@deepseek-ai"
 B=/Users/zhaoxs/Documents/4dsh/deploy-backup
-PACKAGES="dsh dsh-session-title dsh-session-title-llm dsh-session-title-first-prompt-llm dsh-host-apiproxy dsh-client-connection dsh-client-runtime dsh-client-ui-workspace"
+PACKAGES="dsh dsh-session-title dsh-session-title-llm dsh-session-title-first-prompt-llm dsh-host-apiproxy dsh-client-connection dsh-client-runtime dsh-client-ui-workspace dsh-client-ui-model-selection"
 missing=0
 for p in $PACKAGES; do
   if [ ! -d "$B/$p/lib" ]; then
