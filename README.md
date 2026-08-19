@@ -66,6 +66,16 @@ scripts/          开发、同步和验证辅助脚本
 
 提交上游前，以 DeepSeek Harness 当前的贡献指南、架构规范、测试要求和许可证为准。贡献内容应包含清晰的问题说明、设计依据、用户可见行为、验证证据及配套文档，让每一次改进既解决自己的问题，也能成为社区可复用的能力。
 
+## 本地部署与回滚
+
+本工程除向上游贡献外，也会把工作区构建产物部署到本机已安装的 DSH Desktop 做真实环境验证。
+仓库根目录提供了两个回滚脚本，用于撤销本地部署改动：
+
+- `deploy-restore.sh`：从 `deploy-backup/` 快照还原 8 个包的 lib，回滚一次 lib 级部署；
+- `restore-desktop-quit-confirm.sh`：撤销桌面端 `main.js` 的 Cmd+Q 退出确认补丁。
+
+详细背景、用法、前置条件与验证步骤见 [docs/DEPLOY-OPERATIONS.md](docs/DEPLOY-OPERATIONS.md)。
+
 ## 许可证
 
 本工程采用 [MIT 许可证](LICENSE)，便于成果在 DeepSeek Harness 生态中复用、改进和贡献。

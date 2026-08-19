@@ -40,5 +40,8 @@ tmp/
 *.orig
 *.swp
 
+# Local deployment state (pre-deploy snapshot for rollback scripts)
+deploy-backup/
+
 # Embedded fork checkout (independent git repo, see README)
 deepseek-harness/
